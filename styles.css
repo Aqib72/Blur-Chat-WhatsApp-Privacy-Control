@@ -1,0 +1,72 @@
+/* Smooth transitions */
+.blurchat-privacy {
+  transition: filter 180ms ease, opacity 160ms ease !important;
+}
+
+/* Apply blur using inline style from content script, but provide hover-to-reveal */
+.blurchat-hover-reveal {
+  /* by default we rely on inline filter (set by content.js) */
+  /* On hover, remove filter and increase z-index so it becomes readable */
+  transition: filter 120ms ease, opacity 120ms ease !important;
+}
+.blurchat-hover-reveal:hover {
+  filter: blur(0px) !important;
+  opacity: 1 !important;
+}
+
+/* Make sure we don't break layout for avatars when we reduce opacity/blur */
+.blurchat-avatar {
+  transition: filter 180ms ease, opacity 160ms ease !important;
+}
+
+/* Slight shading for blurred text to mimic native extension behavior */
+.blurchat-dim {
+  color: transparent !important;
+  text-shadow: 0 0 6px rgba(0,0,0,0.18) !important;
+}
+
+/* helper to hide content fully (if you decide to hide rather than blur) */
+.blurchat-hidden {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  user-select: none !important;
+}
+
+/* Specific small helpers if needed later */
+.blurchat-no-pointer { pointer-events: none !important; }
+/* Smooth transitions */
+.blurchat-privacy {
+  transition: filter 180ms ease, opacity 160ms ease !important;
+}
+
+/* Apply blur using inline style from content script, but provide hover-to-reveal */
+.blurchat-hover-reveal {
+  /* by default we rely on inline filter (set by content.js) */
+  /* On hover, remove filter and increase z-index so it becomes readable */
+  transition: filter 120ms ease, opacity 120ms ease !important;
+}
+.blurchat-hover-reveal:hover {
+  filter: blur(0px) !important;
+  opacity: 1 !important;
+}
+
+/* Make sure we don't break layout for avatars when we reduce opacity/blur */
+.blurchat-avatar {
+  transition: filter 180ms ease, opacity 160ms ease !important;
+}
+
+/* Slight shading for blurred text to mimic native extension behavior */
+.blurchat-dim {
+  color: transparent !important;
+  text-shadow: 0 0 6px rgba(0,0,0,0.18) !important;
+}
+
+/* helper to hide content fully (if you decide to hide rather than blur) */
+.blurchat-hidden {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  user-select: none !important;
+}
+
+/* Specific small helpers if needed later */
+.blurchat-no-pointer { pointer-events: none !important; }
